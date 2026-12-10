@@ -1,0 +1,33 @@
+{
+ "as_of_date": "2026-12-10",
+ "currency": "INR",
+ "purchase_orders": [
+  {
+   "po_id": "PO-1001",
+   "supplier_id": "SUP-A",
+   "supplier_name": "Apex Components",
+   "product": "controller board",
+   "quantity": 500,
+   "expected_delivery_date": "2026-12-25",
+   "order_value": 2000000
+  },
+  {
+   "po_id": "PO-1002",
+   "supplier_id": "SUP-B",
+   "supplier_name": "Bharat Metals",
+   "product": "steel bracket",
+   "quantity": 1000,
+   "expected_delivery_date": "2026-12-25",
+   "order_value": 400000
+  },
+  {
+   "po_id": "PO-1003",
+   "supplier_id": "SUP-C",
+   "supplier_name": "Coastal Polymers",
+   "product": "polymer housing",
+   "quantity": 800,
+   "expected_delivery_date": "2026-12-25",
+   "order_value": 1200000
+  }
+ ]
+}
