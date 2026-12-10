@@ -1,0 +1,37 @@
+[
+ {
+  "supplier_id": "V-1",
+  "product": "controller board",
+  "available": 600,
+  "unit_price": 4200,
+  "lead_days": 7
+ },
+ {
+  "supplier_id": "V-2",
+  "product": "controller board",
+  "available": 900,
+  "unit_price": 3900,
+  "lead_days": 30
+ },
+ {
+  "supplier_id": "V-3",
+  "product": "steel bracket",
+  "available": 700,
+  "unit_price": 420,
+  "lead_days": 5
+ },
+ {
+  "supplier_id": "V-4",
+  "product": "steel bracket",
+  "available": 600,
+  "unit_price": 450,
+  "lead_days": 6
+ },
+ {
+  "supplier_id": "V-5",
+  "product": "polymer housing",
+  "available": 1000,
+  "unit_price": 1600,
+  "lead_days": 8
+ }
+]
