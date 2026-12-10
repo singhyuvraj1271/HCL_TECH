@@ -1,0 +1,169 @@
+[
+  {
+    "scenario_id": "SC-01",
+    "incident_id": "00000000-0000-4000-8000-000000000001",
+    "affected_pos": [
+      "PO-2001"
+    ],
+    "resolved_delay_days": 5,
+    "confidence_score": 0.96,
+    "conflict_detected": false,
+    "selected_source_id": "EMAIL-001",
+    "base_penalty_inr": "9900.00",
+    "backup_cost_inr": "0.00",
+    "total_exposure_inr": "9900.00",
+    "recommended_plan_status": "NO_FEASIBLE_SUPPLIER",
+    "vendor_allocation": [],
+    "expected_status": "COMPLETED",
+    "force_majeure_accepted": null
+  },
+  {
+    "scenario_id": "SC-02",
+    "incident_id": "00000000-0000-4000-8000-000000000002",
+    "affected_pos": [
+      "PO-2002"
+    ],
+    "resolved_delay_days": 7,
+    "confidence_score": 0.78,
+    "conflict_detected": true,
+    "selected_source_id": "PORT-002",
+    "base_penalty_inr": "5850.00",
+    "backup_cost_inr": "0.00",
+    "total_exposure_inr": "5850.00",
+    "recommended_plan_status": "NO_FEASIBLE_SUPPLIER",
+    "vendor_allocation": [],
+    "expected_status": "PAUSED_HITL_REQUIRED",
+    "force_majeure_accepted": null
+  },
+  {
+    "scenario_id": "SC-03",
+    "incident_id": "00000000-0000-4000-8000-000000000003",
+    "affected_pos": [
+      "PO-2004"
+    ],
+    "resolved_delay_days": 30,
+    "confidence_score": 0.93,
+    "conflict_detected": false,
+    "selected_source_id": "NOTICE-003",
+    "base_penalty_inr": "1008000.00",
+    "backup_cost_inr": "0.00",
+    "total_exposure_inr": "1008000.00",
+    "recommended_plan_status": "NO_FEASIBLE_SUPPLIER",
+    "vendor_allocation": [],
+    "expected_status": "PAUSED_HITL_REQUIRED",
+    "force_majeure_accepted": null
+  },
+  {
+    "scenario_id": "SC-04",
+    "incident_id": "00000000-0000-4000-8000-000000000004",
+    "affected_pos": [
+      "PO-2003"
+    ],
+    "resolved_delay_days": 6,
+    "confidence_score": 0.72,
+    "conflict_detected": false,
+    "selected_source_id": "EMAIL-004",
+    "base_penalty_inr": "9120.00",
+    "backup_cost_inr": "32000.00",
+    "total_exposure_inr": "41120.00",
+    "recommended_plan_status": "RECOMMENDED",
+    "vendor_allocation": [
+      {
+        "supplier_id": "SUP-104",
+        "quantity": 400,
+        "unit_price_inr": "840.00"
+      }
+    ],
+    "expected_status": "PAUSED_HITL_REQUIRED",
+    "force_majeure_accepted": null
+  },
+  {
+    "scenario_id": "SC-05",
+    "incident_id": "00000000-0000-4000-8000-000000000005",
+    "affected_pos": [
+      "PO-2001"
+    ],
+    "resolved_delay_days": 4,
+    "confidence_score": 0.91,
+    "conflict_detected": false,
+    "selected_source_id": "NOTICE-005",
+    "base_penalty_inr": "6600.00",
+    "backup_cost_inr": "61500.00",
+    "total_exposure_inr": "68100.00",
+    "recommended_plan_status": "RECOMMENDED",
+    "vendor_allocation": [
+      {
+        "supplier_id": "SUP-102",
+        "quantity": 500,
+        "unit_price_inr": "1210.00"
+      },
+      {
+        "supplier_id": "SUP-104",
+        "quantity": 100,
+        "unit_price_inr": "1165.00"
+      }
+    ],
+    "expected_status": "COMPLETED",
+    "force_majeure_accepted": null
+  },
+  {
+    "scenario_id": "SC-06",
+    "incident_id": "00000000-0000-4000-8000-000000000006",
+    "affected_pos": [
+      "PO-2002"
+    ],
+    "resolved_delay_days": 4,
+    "confidence_score": 0.9,
+    "conflict_detected": false,
+    "selected_source_id": "NOTICE-006",
+    "base_penalty_inr": "2925.00",
+    "backup_cost_inr": "0.00",
+    "total_exposure_inr": "2925.00",
+    "recommended_plan_status": "NO_FEASIBLE_SUPPLIER",
+    "vendor_allocation": [],
+    "expected_status": "COMPLETED",
+    "force_majeure_accepted": false
+  },
+  {
+    "scenario_id": "SC-07",
+    "incident_id": "00000000-0000-4000-8000-000000000007",
+    "affected_pos": [
+      "PO-2004"
+    ],
+    "resolved_delay_days": 10,
+    "confidence_score": 0.94,
+    "conflict_detected": false,
+    "selected_source_id": "NOTICE-007",
+    "base_penalty_inr": "403200.00",
+    "backup_cost_inr": "0.00",
+    "total_exposure_inr": "403200.00",
+    "recommended_plan_status": "NO_FEASIBLE_SUPPLIER",
+    "vendor_allocation": [],
+    "expected_status": "COMPLETED",
+    "force_majeure_accepted": null
+  },
+  {
+    "scenario_id": "SC-08",
+    "incident_id": "00000000-0000-4000-8000-000000000008",
+    "affected_pos": [
+      "PO-2005"
+    ],
+    "resolved_delay_days": 3,
+    "confidence_score": 0.97,
+    "conflict_detected": false,
+    "selected_source_id": "NOTICE-008",
+    "base_penalty_inr": "0.00",
+    "backup_cost_inr": "5000.00",
+    "total_exposure_inr": "5000.00",
+    "recommended_plan_status": "RECOMMENDED",
+    "vendor_allocation": [
+      {
+        "supplier_id": "SUP-102",
+        "quantity": 500,
+        "unit_price_inr": "145.00"
+      }
+    ],
+    "expected_status": "COMPLETED",
+    "force_majeure_accepted": null
+  }
+]

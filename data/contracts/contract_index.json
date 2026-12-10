@@ -1,0 +1,51 @@
+[
+  {
+    "doc_name": "MSA_ASTER_2026.pdf",
+    "supplier_id": "SUP-101",
+    "section": "§ 8.2",
+    "daily_penalty_rate_pct": "0.50",
+    "grace_period_days": 2,
+    "penalty_cap_pct": "10.00",
+    "force_majeure_section": "§ 11.1",
+    "force_majeure_requires": [
+      "written notice within 5 calendar days",
+      "documentary evidence of the event",
+      "reasonable mitigation steps"
+    ],
+    "quote": "For each day of delay beyond the two (2) day grace period, liquidated damages shall accrue at 0.50% of the delayed purchase-order line value per day, subject to a maximum of 10% of that line value. This schedule applies to SUP-101 and SUP-104.",
+    "supplier_ids": [
+      "SUP-101",
+      "SUP-104"
+    ]
+  },
+  {
+    "doc_name": "MSA_BEACON_2026.pdf",
+    "supplier_id": "SUP-102",
+    "section": "§ 7.4",
+    "daily_penalty_rate_pct": "0.75",
+    "grace_period_days": 1,
+    "penalty_cap_pct": "15.00",
+    "force_majeure_section": "§ 12.3",
+    "force_majeure_requires": [
+      "written notice within 3 calendar days",
+      "official evidence supporting the event",
+      "proof that performance was prevented"
+    ],
+    "quote": "For each day of delay beyond the one (1) day grace period, liquidated damages shall accrue at 0.75% of the delayed purchase-order line value per day, subject to a maximum of 15% of that line value."
+  },
+  {
+    "doc_name": "MSA_CREST_2026.pdf",
+    "supplier_id": "SUP-103",
+    "section": "§ 9.1",
+    "daily_penalty_rate_pct": "1.00",
+    "grace_period_days": 3,
+    "penalty_cap_pct": "12.00",
+    "force_majeure_section": "§ 13.2",
+    "force_majeure_requires": [
+      "written notice within 5 calendar days",
+      "independent documentary evidence",
+      "reasonable mitigation steps"
+    ],
+    "quote": "For each day of delay beyond the three (3) day grace period, liquidated damages shall accrue at 1.00% of the delayed purchase-order line value per day, subject to a maximum of 12% of that line value."
+  }
+]

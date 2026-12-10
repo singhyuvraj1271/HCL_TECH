@@ -1,0 +1,173 @@
+[
+  {
+    "scenario_id": "SC-01",
+    "title": "Single source, ordinary delay",
+    "po_id": "PO-2001",
+    "supplier_id": "SUP-101",
+    "delay_days": 5,
+    "confidence_score": 0.96,
+    "sources": [
+      {
+        "source_id": "EMAIL-001",
+        "type": "email",
+        "authority": 2,
+        "published_at": "2026-12-10T08:00:00+05:30",
+        "delay_days": 5,
+        "text": "Aster Components reports a five-day dispatch delay for BAT-01."
+      }
+    ],
+    "force_majeure_claim": false,
+    "expected_conflict": false
+  },
+  {
+    "scenario_id": "SC-02",
+    "title": "Conflicting email and official port notice",
+    "po_id": "PO-2002",
+    "supplier_id": "SUP-102",
+    "delay_days": 7,
+    "confidence_score": 0.78,
+    "sources": [
+      {
+        "source_id": "EMAIL-002",
+        "type": "email",
+        "authority": 2,
+        "published_at": "2026-12-10T07:00:00+05:30",
+        "delay_days": 2,
+        "text": "Beacon email estimates a two-day delay."
+      },
+      {
+        "source_id": "PORT-002",
+        "type": "official_port_notice",
+        "authority": 3,
+        "published_at": "2026-12-10T09:00:00+05:30",
+        "delay_days": 7,
+        "text": "Official port notice confirms a seven-day closure affecting the route."
+      }
+    ],
+    "force_majeure_claim": false,
+    "expected_conflict": true
+  },
+  {
+    "scenario_id": "SC-03",
+    "title": "High financial exposure requiring approval",
+    "po_id": "PO-2004",
+    "supplier_id": "SUP-104",
+    "delay_days": 30,
+    "confidence_score": 0.93,
+    "sources": [
+      {
+        "source_id": "NOTICE-003",
+        "type": "supplier_notice",
+        "authority": 3,
+        "published_at": "2026-12-10T09:10:00+05:30",
+        "delay_days": 30,
+        "text": "Delta Power confirms a thirty-day production delay."
+      }
+    ],
+    "force_majeure_claim": false,
+    "expected_conflict": false
+  },
+  {
+    "scenario_id": "SC-04",
+    "title": "Low confidence requires approval",
+    "po_id": "PO-2003",
+    "supplier_id": "SUP-103",
+    "delay_days": 6,
+    "confidence_score": 0.72,
+    "sources": [
+      {
+        "source_id": "EMAIL-004",
+        "type": "email",
+        "authority": 1,
+        "published_at": "2026-12-10T08:30:00+05:30",
+        "delay_days": 6,
+        "text": "Unverified forwarded message suggests a six-day delay."
+      }
+    ],
+    "force_majeure_claim": false,
+    "expected_conflict": false
+  },
+  {
+    "scenario_id": "SC-05",
+    "title": "Two-vendor split for insufficient single-vendor stock",
+    "po_id": "PO-2001",
+    "supplier_id": "SUP-101",
+    "delay_days": 4,
+    "confidence_score": 0.91,
+    "sources": [
+      {
+        "source_id": "NOTICE-005",
+        "type": "supplier_notice",
+        "authority": 3,
+        "published_at": "2026-12-10T09:15:00+05:30",
+        "delay_days": 4,
+        "text": "Aster confirms a four-day delay."
+      }
+    ],
+    "force_majeure_claim": false,
+    "expected_conflict": false,
+    "force_split": true
+  },
+  {
+    "scenario_id": "SC-06",
+    "title": "Force-majeure claim missing evidence",
+    "po_id": "PO-2002",
+    "supplier_id": "SUP-102",
+    "delay_days": 4,
+    "confidence_score": 0.9,
+    "sources": [
+      {
+        "source_id": "NOTICE-006",
+        "type": "supplier_notice",
+        "authority": 3,
+        "published_at": "2026-12-10T09:20:00+05:30",
+        "delay_days": 4,
+        "text": "Beacon claims a force-majeure event but supplies no supporting documents."
+      }
+    ],
+    "force_majeure_claim": true,
+    "force_majeure_evidence": []
+  },
+  {
+    "scenario_id": "SC-07",
+    "title": "No feasible backup supplier before deadline",
+    "po_id": "PO-2004",
+    "supplier_id": "SUP-104",
+    "delay_days": 10,
+    "confidence_score": 0.94,
+    "sources": [
+      {
+        "source_id": "NOTICE-007",
+        "type": "supplier_notice",
+        "authority": 3,
+        "published_at": "2026-12-10T09:25:00+05:30",
+        "delay_days": 10,
+        "text": "Delta reports a ten-day delay."
+      }
+    ],
+    "force_majeure_claim": false,
+    "expected_conflict": false,
+    "required_by_override": "2026-12-12"
+  },
+  {
+    "scenario_id": "SC-08",
+    "title": "Idempotent re-submission",
+    "po_id": "PO-2005",
+    "supplier_id": "SUP-105",
+    "delay_days": 3,
+    "confidence_score": 0.97,
+    "sources": [
+      {
+        "source_id": "NOTICE-008",
+        "type": "supplier_notice",
+        "authority": 3,
+        "published_at": "2026-12-10T09:30:00+05:30",
+        "delay_days": 3,
+        "text": "Evergreen Cables reports a three-day delay."
+      }
+    ],
+    "force_majeure_claim": false,
+    "expected_conflict": false,
+    "idempotency_key": "demo-sc-08"
+  }
+]
