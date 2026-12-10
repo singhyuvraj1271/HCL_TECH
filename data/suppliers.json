@@ -1,0 +1,113 @@
+[
+  {
+    "supplier_id": "SUP-101",
+    "name": "Aster Components",
+    "products": [
+      "BAT-01",
+      "PCB-01"
+    ],
+    "unit_prices_inr": {
+      "BAT-01": "1180.00",
+      "PCB-01": "820.00"
+    },
+    "lead_time_days": 3,
+    "warehouse_stock": {
+      "BAT-01": 700,
+      "PCB-01": 300
+    },
+    "moq": {
+      "BAT-01": 100,
+      "PCB-01": 50
+    },
+    "reliability_score": 0.96,
+    "active": true
+  },
+  {
+    "supplier_id": "SUP-102",
+    "name": "Beacon Industrial",
+    "products": [
+      "BAT-01",
+      "CAB-01"
+    ],
+    "unit_prices_inr": {
+      "BAT-01": "1210.00",
+      "CAB-01": "145.00"
+    },
+    "lead_time_days": 5,
+    "warehouse_stock": {
+      "BAT-01": 500,
+      "CAB-01": 1200
+    },
+    "moq": {
+      "BAT-01": 100,
+      "CAB-01": 100
+    },
+    "reliability_score": 0.93,
+    "active": true
+  },
+  {
+    "supplier_id": "SUP-103",
+    "name": "Crest Electronics",
+    "products": [
+      "PCB-01",
+      "CAB-01"
+    ],
+    "unit_prices_inr": {
+      "PCB-01": "795.00",
+      "CAB-01": "151.00"
+    },
+    "lead_time_days": 4,
+    "warehouse_stock": {
+      "PCB-01": 650,
+      "CAB-01": 800
+    },
+    "moq": {
+      "PCB-01": 50,
+      "CAB-01": 100
+    },
+    "reliability_score": 0.91,
+    "active": true
+  },
+  {
+    "supplier_id": "SUP-104",
+    "name": "Delta Power",
+    "products": [
+      "BAT-01",
+      "PCB-01"
+    ],
+    "unit_prices_inr": {
+      "BAT-01": "1165.00",
+      "PCB-01": "840.00"
+    },
+    "lead_time_days": 7,
+    "warehouse_stock": {
+      "BAT-01": 250,
+      "PCB-01": 500
+    },
+    "moq": {
+      "BAT-01": 100,
+      "PCB-01": 50
+    },
+    "reliability_score": 0.89,
+    "active": true
+  },
+  {
+    "supplier_id": "SUP-105",
+    "name": "Evergreen Cables",
+    "products": [
+      "CAB-01"
+    ],
+    "unit_prices_inr": {
+      "CAB-01": "139.00"
+    },
+    "lead_time_days": 2,
+    "warehouse_stock": {
+      "CAB-01": 900
+    },
+    "moq": {
+      "CAB-01": 100
+    },
+    "reliability_score": 0.95,
+    "active": true
+  }
+]

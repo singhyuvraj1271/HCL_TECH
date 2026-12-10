@@ -1,0 +1,36 @@
+[
+  {
+    "supplier_id": "SUP-101",
+    "stock": {
+      "BAT-01": 700,
+      "PCB-01": 300
+    }
+  },
+  {
+    "supplier_id": "SUP-102",
+    "stock": {
+      "BAT-01": 500,
+      "CAB-01": 1200
+    }
+  },
+  {
+    "supplier_id": "SUP-103",
+    "stock": {
+      "PCB-01": 650,
+      "CAB-01": 800
+    }
+  },
+  {
+    "supplier_id": "SUP-104",
+    "stock": {
+      "BAT-01": 250,
+      "PCB-01": 500
+    }
+  },
+  {
+    "supplier_id": "SUP-105",
+    "stock": {
+      "CAB-01": 900
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "dataset_name": "SupplyGuard Official-Aligned Synthetic Dataset",
+  "version": "1.0",
+  "scenario_count": 8,
+  "msa_pdf_count": 3,
+  "currency": "INR",
+  "incident_date": "2026-12-10",
+  "files_note": "See README.md for assumptions and schema alignment."
+}

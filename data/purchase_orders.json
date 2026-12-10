@@ -1,0 +1,62 @@
+[
+  {
+    "po_id": "PO-2001",
+    "supplier_id": "SUP-101",
+    "product_id": "BAT-01",
+    "quantity": 600,
+    "unit_price_inr": "1100.00",
+    "po_value_inr": "660000.00",
+    "required_by": "2026-12-18",
+    "status": "OPEN"
+  },
+  {
+    "po_id": "PO-2002",
+    "supplier_id": "SUP-102",
+    "product_id": "CAB-01",
+    "quantity": 1000,
+    "unit_price_inr": "130.00",
+    "po_value_inr": "130000.00",
+    "required_by": "2026-12-16",
+    "status": "OPEN"
+  },
+  {
+    "po_id": "PO-2003",
+    "supplier_id": "SUP-103",
+    "product_id": "PCB-01",
+    "quantity": 400,
+    "unit_price_inr": "760.00",
+    "po_value_inr": "304000.00",
+    "required_by": "2026-12-20",
+    "status": "OPEN"
+  },
+  {
+    "po_id": "PO-2004",
+    "supplier_id": "SUP-104",
+    "product_id": "BAT-01",
+    "quantity": 900,
+    "unit_price_inr": "11200.00",
+    "po_value_inr": "10080000.00",
+    "required_by": "2026-12-22",
+    "status": "OPEN"
+  },
+  {
+    "po_id": "PO-2005",
+    "supplier_id": "SUP-105",
+    "product_id": "CAB-01",
+    "quantity": 500,
+    "unit_price_inr": "135.00",
+    "po_value_inr": "67500.00",
+    "required_by": "2026-12-17",
+    "status": "OPEN"
+  },
+  {
+    "po_id": "PO-2006",
+    "supplier_id": "SUP-101",
+    "product_id": "PCB-01",
+    "quantity": 200,
+    "unit_price_inr": "780.00",
+    "po_value_inr": "156000.00",
+    "required_by": "2026-12-19",
+    "status": "OPEN"
+  }
+]
